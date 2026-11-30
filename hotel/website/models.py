@@ -42,7 +42,7 @@ class Booking(models.Model):
         ('confirmed', 'Confirmed'),
         ('pending', 'Pending')
     )
-    status=models.CharField(max_length=200,default="confirmed",choices=status_opt)
+    status=models.CharField(max_length=200,default="pending",choices=status_opt)
     address=models.CharField(max_length=500)
     phone=models.PositiveIntegerField()
     
