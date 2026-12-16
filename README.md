@@ -1,4 +1,4 @@
-# Cozy Heaven — Hotel Room Booking Web Application
+# Cozy Haven — Hotel Room Management & Booking System
 
 A full-stack hotel room booking web application built with **Python**, **Django 5**, **SQLite**, and **Bootstrap 5**.
 
